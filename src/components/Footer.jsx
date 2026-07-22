@@ -20,28 +20,22 @@ function FacebookIcon({ size = 16, className = '' }) {
 
 export default function Footer() {
   return (
-    <footer className="bg-dark text-white">
+    <footer className="bg-brand text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="grid md:grid-cols-4 gap-10">
           {/* Brand */}
           <div className="md:col-span-1">
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 bg-gold rounded-xl flex items-center justify-center">
-                <span className="text-dark font-serif text-xl font-bold">A</span>
-              </div>
-              <div>
-                <span className="text-xl font-serif font-bold tracking-tight">AZZO</span>
-                <span className="block text-xs text-gray-400 tracking-widest uppercase">Arquitetura</span>
-              </div>
+            <div className="flex items-center mb-4">
+              <span className="text-2xl font-bold tracking-[0.3em] uppercase" style={{ fontFamily: 'Cinzel, serif' }}>AF</span>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed">
-              Arquitetura com propósito, feita para você. Transformando espaços em experiências desde 2020.
+              Arquitetura com propósito, feita para você. Transformando espaços em experiências desde 2019.
             </p>
           </div>
 
           {/* Links */}
           <div>
-            <h4 className="text-gold font-serif text-sm uppercase tracking-wider mb-4">Navegação</h4>
+            <h4 className="text-accent font-serif text-sm uppercase tracking-wider mb-4">Navegação</h4>
             <ul className="space-y-2">
               <li><a href="#home" className="text-gray-400 hover:text-white text-sm transition-colors">Home</a></li>
               <li><a href="#servicos" className="text-gray-400 hover:text-white text-sm transition-colors">Serviços</a></li>
@@ -53,7 +47,7 @@ export default function Footer() {
 
           {/* Serviços */}
           <div>
-            <h4 className="text-gold font-serif text-sm uppercase tracking-wider mb-4">Serviços</h4>
+            <h4 className="text-accent font-serif text-sm uppercase tracking-wider mb-4">Serviços</h4>
             <ul className="space-y-2">
               <li><span className="text-gray-400 text-sm">Projetos Residenciais</span></li>
               <li><span className="text-gray-400 text-sm">Projetos Comerciais</span></li>
@@ -65,29 +59,29 @@ export default function Footer() {
 
           {/* Contato */}
           <div>
-            <h4 className="text-gold font-serif text-sm uppercase tracking-wider mb-4">Contato</h4>
+            <h4 className="text-accent font-serif text-sm uppercase tracking-wider mb-4">Contato</h4>
             <ul className="space-y-3">
               <li className="flex items-center gap-2 text-gray-400 text-sm">
-                <Phone size={14} className="text-gold shrink-0" />
-                <a href="tel:+5541987359848" className="hover:text-white transition-colors">(41) 98735-9848</a>
+                <Phone size={14} className="text-accent shrink-0" />
+                <a href="tel:+5547996478167" className="hover:text-white transition-colors">(47) 99647-8167</a>
               </li>
               <li className="flex items-center gap-2 text-gray-400 text-sm">
-                <Mail size={14} className="text-gold shrink-0" />
-                <a href="mailto:contato@azzoarquitetura.com.br" className="hover:text-white transition-colors">contato@azzoarquitetura.com.br</a>
+                <Mail size={14} className="text-accent shrink-0" />
+                <a href="mailto:contato@afstudioarquitetura.com.br" className="hover:text-white transition-colors">contato@afstudioarquitetura.com.br</a>
               </li>
               <li className="flex items-center gap-2 text-gray-400 text-sm">
-                <MapPin size={14} className="text-gold shrink-0" />
-                <span>Presidente Getúlio, SC</span>
+                <MapPin size={14} className="text-accent shrink-0" />
+                <span>Tv. Luís Rigo, 261 - Sl 102 - Centro, Presidente Getúlio - SC</span>
               </li>
             </ul>
             <div className="flex gap-3 mt-4">
-              <a href="https://www.instagram.com/azzo.arq/" target="_blank" rel="noopener noreferrer"
-                 className="w-9 h-9 bg-white/10 rounded-lg flex items-center justify-center hover:bg-gold transition-colors group">
-                <InstagramIcon size={16} className="text-gray-400 group-hover:text-dark transition-colors" />
+              <a href="https://www.instagram.com/afstudio.arq/" target="_blank" rel="noopener noreferrer"
+                 className="w-9 h-9 bg-white/10 rounded-lg flex items-center justify-center hover:bg-accent transition-colors group">
+                <InstagramIcon size={16} className="text-gray-400 group-hover:text-brand transition-colors" />
               </a>
-              <a href="https://www.facebook.com/azzoarquitetura/" target="_blank" rel="noopener noreferrer"
-                 className="w-9 h-9 bg-white/10 rounded-lg flex items-center justify-center hover:bg-gold transition-colors group">
-                <FacebookIcon size={16} className="text-gray-400 group-hover:text-dark transition-colors" />
+              <a href="https://www.facebook.com/afstudioarquitetura/" target="_blank" rel="noopener noreferrer"
+                 className="w-9 h-9 bg-white/10 rounded-lg flex items-center justify-center hover:bg-accent transition-colors group">
+                <FacebookIcon size={16} className="text-gray-400 group-hover:text-brand transition-colors" />
               </a>
             </div>
           </div>
@@ -95,7 +89,7 @@ export default function Footer() {
 
         <div className="border-t border-white/10 mt-12 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-gray-500 text-xs">
-            &copy; {new Date().getFullYear()} Azzo Arquitetura. Todos os direitos reservados.
+            &copy; {new Date().getFullYear()} AF Studio | Arquitetura e Engenharia. Todos os direitos reservados.
           </p>
           <p className="text-gray-600 text-xs">
             Presidente Getúlio — Santa Catarina

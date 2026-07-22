@@ -1,6 +1,6 @@
 import { MessageCircle } from 'lucide-react'
 
-const WHATSAPP = 'https://wa.me/5541987359848?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20os%20serviços%20da%20Azzo%20Arquitetura.'
+const WHATSAPP = 'https://wa.me/5547996478167?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20os%20serviços%20da%20AF Studio%20Arquitetura.'
 
 export default function WhatsappButton() {
   return (
