@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proposta Comercial — Azzo Arquitetura</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Georgia', 'Times New Roman', serif; background: #faf8f5; color: #1a1a2e; line-height: 1.7; }
+    .page { max-width: 900px; margin: 0 auto; padding: 60px 40px; }
+    .cover { text-align: center; padding: 80px 0; border-bottom: 2px solid #c9a96e; margin-bottom: 60px; }
+    .cover .logo { font-size: 72px; color: #c9a96e; font-weight: bold; margin-bottom: 20px; }
+    .cover h1 { font-size: 36px; margin-bottom: 10px; }
+    .cover .sub { color: #c9a96e; font-size: 16px; text-transform: uppercase; letter-spacing: 4px; }
+    .cover .date { color: #888; margin-top: 30px; font-size: 14px; }
+
+    h2 { font-size: 24px; margin: 50px 0 20px; color: #1a1a2e; border-bottom: 1px solid #e0d5c0; padding-bottom: 12px; }
+    h3 { font-size: 18px; margin: 30px 0 15px; color: #c9a96e; }
+
+    p, li { font-size: 15px; color: #444; margin-bottom: 12px; }
+
+    .problem-box { background: #fff; border-left: 4px solid #e74c3c; padding: 20px; margin: 20px 0; border-radius: 0 8px 8px 0; }
+    .solution-box { background: #fff; border-left: 4px solid #27ae60; padding: 20px; margin: 20px 0; border-radius: 0 8px 8px 0; }
+    .gold-box { background: #fff; border-left: 4px solid #c9a96e; padding: 20px; margin: 20px 0; border-radius: 0 8px 8px 0; }
+
+    table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 14px; }
+    th, td { padding: 14px 16px; text-align: left; border-bottom: 1px solid #e0d5c0; }
+    th { background: #1a1a2e; color: #c9a96e; font-weight: normal; text-transform: uppercase; font-size: 12px; letter-spacing: 1px; }
+    tr:hover { background: #fff; }
+
+    .pricing { display: flex; gap: 20px; margin: 30px 0; }
+    .pricing .card { flex: 1; background: #fff; border-radius: 12px; padding: 30px; text-align: center; border: 1px solid #e0d5c0; }
+    .pricing .card.featured { border-color: #c9a96e; box-shadow: 0 8px 30px rgba(201,169,110,0.15); }
+    .pricing .card h4 { font-size: 14px; text-transform: uppercase; letter-spacing: 2px; color: #888; margin-bottom: 10px; }
+    .pricing .card .price { font-size: 42px; color: #c9a96e; font-weight: bold; }
+    .pricing .card .period { font-size: 13px; color: #888; }
+    .pricing .card ul { list-style: none; margin: 20px 0; padding: 0; }
+    .pricing .card ul li { padding: 8px 0; font-size: 13px; border-bottom: 1px solid #f0ebe0; }
+    .pricing .card ul li:last-child { border: none; }
+    .pricing .card .badge { display: inline-block; background: #c9a96e; color: #fff; font-size: 11px; padding: 4px 12px; border-radius: 20px; margin-bottom: 12px; text-transform: uppercase; letter-spacing: 1px; }
+
+    .cta-button { display: inline-block; background: #c9a96e; color: #1a1a2e; padding: 16px 36px; border-radius: 50px; text-decoration: none; font-weight: bold; font-size: 16px; margin-top: 20px; }
+    .cta-button:hover { background: #a8884a; }
+
+    .checklist { list-style: none; padding: 0; }
+    .checklist li { padding: 6px 0; }
+    .checklist li::before { content: '✓ '; color: #27ae60; font-weight: bold; }
+
+    .footer-note { margin-top: 60px; padding-top: 30px; border-top: 1px solid #e0d5c0; text-align: center; color: #888; font-size: 13px; }
+    .red { color: #e74c3c; }
+    .green { color: #27ae60; }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- COVER -->
+  <div class="cover">
+    <div class="logo">A</div>
+    <h1>Proposta de Novo Site</h1>
+    <div class="sub">Azzo Arquitetura</div>
+    <div class="date">Presidente Getúlio, SC — Julho 2026</div>
+  </div>
+
+  <!-- PROBLEMA -->
+  <h2>🔍 Diagnóstico do Site Atual</h2>
+  <p>Analisamos o site atual (Wix), Instagram (@azzo.arq) e Facebook. Aqui está o que encontramos:</p>
+
+  <div class="problem-box">
+    <h3>Problemas Críticos</h3>
+    <table>
+      <tr><th>Problema</th><th>Impacto</th></tr>
+      <tr><td><strong>Sem SEO</strong> — zero meta tags, sem schema markup, sem sitemap</td><td class="red">Invisível no Google</td></tr>
+      <tr><td><strong>Wix pesado</strong> — 437KB de HTML, carregamento lento</td><td class="red">Visitantes desistem antes de abrir</td></tr>
+      <tr><td><strong>Sem portfólio de projetos</strong> — essencial para arquitetura</td><td class="red">Cliente não vê seu trabalho</td></tr>
+      <tr><td><strong>Sem WhatsApp integrado</strong> — formulário frio sem resposta rápida</td><td class="red">Perda de leads quentes</td></tr>
+      <tr><td><strong>Conteúdo escasso</strong> — apenas 3 parágrafos de texto</td><td class="red">Google ignora o site</td></tr>
+      <tr><td><strong>Sem blog</strong> — zero tráfego orgânico contínuo</td><td class="red">Sem visitantes novos</td></tr>
+      <tr><td><strong>Layout fixo 980px</strong> — não adaptado para celular</td><td class="red">70% dos acessos são mobile</td></tr>
+      <tr><td><strong>Instagram desconectado</strong> — sem link orgânico entre redes</td><td class="red">Seguidores não viram clientes</td></tr>
+    </table>
+  </div>
+
+  <!-- SOLUÇÃO -->
+  <h2>✅ O Novo Site — O Que Muda</h2>
+
+  <div class="solution-box">
+    <table>
+      <tr><th>Item</th><th>Antes (Wix)</th><th>Depois (Novo Site)</th></tr>
+      <tr><td>Velocidade</td><td class="red">Lento (437KB)</td><td class="green">Rápido (~50KB)</td></tr>
+      <tr><td>SEO</td><td class="red">Inexistente</td><td class="green">Schema + Sitemap + Meta Tags</td></tr>
+      <tr><td>Portfólio</td><td class="red">Não tem</td><td class="green">Galeria de projetos com hover</td></tr>
+      <tr><td>WhatsApp</td><td class="red">Não integrado</td><td class="green">Botão fixo + formulário → WhatsApp</td></tr>
+      <tr><td>Mobile</td><td class="red">980px fixo</td><td class="green">100% responsivo</td></tr>
+      <tr><td>Depoimentos</td><td class="red">Não tem</td><td class="green">Seção social com avatares</td></tr>
+      <tr><td>Blog</td><td class="red">Não tem</td><td class="green">Base para artigos de SEO</td></tr>
+      <tr><td>Google Maps</td><td class="red">Não tem</td><td class="green">Integrado (opcional)</td></tr>
+    </table>
+  </div>
+
+  <!-- SEÇÕES DO SITE -->
+  <h2>📐 Estrutura do Novo Site</h2>
+  <ol>
+    <li><strong>Hero</strong> — headline impactante + CTAs (Orçamento / Serviços)</li>
+    <li><strong>Serviços</strong> — 3 cards: Projetos Personalizados, Reformas, Consultoria</li>
+    <li><strong>Portfólio</strong> — galeria de projetos com hover interativo</li>
+    <li><strong>Sobre</strong> — história da Azzo + números (50+ projetos, 30+ clientes)</li>
+    <li><strong>Depoimentos</strong> — 3 cards com estrelas, avatar e cidade</li>
+    <li><strong>CTA Banner</strong> — "Pronto para transformar seu espaço?" → WhatsApp</li>
+    <li><strong>FAQ</strong> — 5 perguntas frequentes (sanar objeções antes do contato)</li>
+    <li><strong>Contato</strong> — formulário que envia direto pro WhatsApp + telefone/email</li>
+  </ol>
+
+  <!-- PLANOS -->
+  <h2>💰 Modelos de Contrato</h2>
+
+  <div class="pricing">
+    <div class="card">
+      <h4>Criação + 1º Mês</h4>
+      <div class="price">R$ 1.200</div>
+      <div class="period">pagamento único</div>
+      <ul>
+        <li>Site completo com SEO</li>
+        <li>Design responsivo</li>
+        <li>Formulário → WhatsApp</li>
+        <li>Portfólio de projetos</li>
+        <li>Hospedagem gratuita (Vercel)</li>
+        <li>Domínio mantido no Registro.br</li>
+        <li>1 mês de suporte</li>
+      </ul>
+    </div>
+    <div class="card featured">
+      <div class="badge">⭐ Recomendado</div>
+      <h4>Mensalidade</h4>
+      <div class="price">R$ 197</div>
+      <div class="period">/mês</div>
+      <ul>
+        <li>Tudo do plano acima</li>
+        <li>Hospedagem gerenciada</li>
+        <li>Atualizações de conteúdo</li>
+        <li>Manutenção e segurança</li>
+        <li>Relatório mensal de visitas</li>
+        <li>Postagens no blog (1/mês)</li>
+        <li>Suporte prioritário WhatsApp</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>Comissão</h4>
+      <div class="price">15%</div>
+      <div class="period">por lead fechado</div>
+      <ul>
+        <li>Site completo (R$ 0 upfront)</li>
+        <li>Hospedagem gratuita</li>
+        <li>SEO otimizado</li>
+        <li>Comissão sobre projetos fechados</li>
+        <li>via formulário do site</li>
+        <li>Tracking de leads</li>
+        <li>Mínimo 6 meses de contrato</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- PRÓXIMOS PASSOS -->
+  <h2>🚀 Próximos Passos</h2>
+  <div class="gold-box">
+    <ol>
+      <li><strong>Aprovação da proposta</strong> — definir modelo (criação / mensal / comissão)</li>
+      <li><strong>Briefing</strong> — 30 min de conversa para alinhar cores, projetos e tom de voz</li>
+      <li><strong>Desenvolvimento</strong> — entrega em 5-7 dias úteis</li>
+      <li><strong>Revisão</strong> — 1 rodada de ajustes</li>
+      <li><strong>Publicação</strong> — substituição do Wix pelo novo site no domínio azzoarquitetura.com.br</li>
+    </ol>
+  </div>
+
+  <!-- POR QUE EU -->
+  <h2>👤 Por Que Eu?</h2>
+  <ul class="checklist">
+    <li>Desenvolvedor Full-Stack com 26+ projetos publicados</li>
+    <li>Especialista em SEO técnico e performance web</li>
+    <li>Experiência com sites comerciais de alto desempenho</li>
+    <li>Aluno do Técnico em Informática do IFC — bolsista de pesquisa</li>
+    <li>Atendimento direto via WhatsApp — sem burocracia</li>
+  </ul>
+
+  <div class="footer-note">
+    <p>Proposta válida por 15 dias.</p>
+    <p>Dúvidas? Chama no WhatsApp: (47) 97615-6032</p>
+    <p style="margin-top: 20px; font-size: 18px;">
+      <a href="https://wa.me/554797615032?text=Olá!%20Recebi%20a%20proposta%20do%20site.%20Vamos%20conversar!" class="cta-button" style="font-size: 18px;">
+        💬 Quero esse site para minha empresa
+      </a>
+    </p>
+  </div>
+
+</div>
+</body>
+</html>

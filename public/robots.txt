@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.azzoarquitetura.com.br/sitemap.xml
+
+# Bloquear assets do Wix (se ainda existirem)
+Disallow: /_api/
+Disallow: /_partials/

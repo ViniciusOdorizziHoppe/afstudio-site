@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #c9a96e;
+  --color-gold-light: #d4ba87;
+  --color-gold-dark: #a8884a;
+  --color-dark: #1a1a2e;
+  --color-dark-light: #2a2a3e;
+  --color-cream: #faf8f5;
+  --color-cream-dark: #f0ebe0;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif; }
+  h1, h2, h3 { font-family: 'Georgia', 'Times New Roman', serif; }
+}
